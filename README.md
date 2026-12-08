@@ -1,4 +1,9 @@
-# Stashd
+# Stashd PHP reference
+
+This is the maintained PHP application and behavioural reference. Existing PHP
+deployments continue to use their PHP artifacts and data. See the
+[repository transition notice](https://github.com/Lost-and-Fonds/docs/blob/main/repository-transition.md)
+for source URLs and release guidance.
 
 **Stashd is a self-hosted tool for preserving media you care about.**
 
