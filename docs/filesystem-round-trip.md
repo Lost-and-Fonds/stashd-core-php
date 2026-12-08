@@ -4,7 +4,7 @@ Filesystem is a first-party, in-process Core integration. Configuration, discove
 acquisition and Vault-only Filesystem Broadcast publication are implemented.
 The [Tempest alignment note](filesystem-tempest-decisions.md) records the PR1
 retrospective, installed APIs and narrow exceptions retained after review.
-The lifecycle work follows [issue #28](https://github.com/Lost-and-Fonds/stashd/issues/28).
+The lifecycle work follows [issue #28](https://github.com/Lost-and-Fonds/stashd-core-php/issues/28).
 
 ## Stash round trip through Operations
 

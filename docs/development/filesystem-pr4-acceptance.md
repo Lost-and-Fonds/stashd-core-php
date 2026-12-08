@@ -1,13 +1,13 @@
 # PR 4: interruption, recovery and stale-worker authority
 
 **Acceptance-first; stop for architectural review. Do not merge.**
-PR [#93](https://github.com/Lost-and-Fonds/stashd/pull/93) changes tests and this
+PR [#93](https://github.com/Lost-and-Fonds/stashd-core-php/pull/93) changes tests and this
 report only. No production fix, general recovery service or PR 5 work is included.
 
 ## Baseline and failure classification
 
 The latest baseline CI run,
-[41745192142](https://github.com/Lost-and-Fonds/stashd/actions/runs/41745192142),
+[41745192142](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41745192142),
 failed its two new tests before recovery assertions: an Assignment **URN** was
 bound to a PostgreSQL **UUID** column. This was a harness defect, not a product
 failure. Reads now use `Identifier::parse(...)->uuidFor(Assignment::class)`.

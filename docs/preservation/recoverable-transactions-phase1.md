@@ -61,7 +61,7 @@ these remain the planning sources rather than copies of their contents):
 
 The later recovery decisions refine the draft: authoritative completion does not
 wait for SQL/search. Proposed draft field names are not ratified APIs. The
-[architecture charter](https://github.com/Lost-and-Fonds/stashd/issues/38) and
+[architecture charter](https://github.com/Lost-and-Fonds/stashd-core-php/issues/38) and
 [organization project](https://github.com/orgs/Lost-and-Fonds/projects/1) retain
 cross-repository planning authority. No protocol/SDK/plugin changes belong here.
 

@@ -51,7 +51,7 @@ strictly validated disposable databases/roles/schemas; test administration is
 separate from unreachable ordinary application DB configuration. This initial
 projection is deliberately all-or-nothing: damage in one unrelated Item or Asset
 blocks restoring healthy rows. Per-Item recovery isolation is deferred and tracked
-in [#60](https://github.com/Lost-and-Fonds/stashd/issues/60); it is not approved as
+in [#60](https://github.com/Lost-and-Fonds/stashd-core-php/issues/60); it is not approved as
 the final catalogue recovery behavior.
 
 Review decisions still required: permanent-evidence retention, user-facing

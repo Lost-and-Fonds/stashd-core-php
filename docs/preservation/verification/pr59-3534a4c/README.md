@@ -32,7 +32,7 @@ The reader was rerun successfully after the evidence was copied; no Stashd Pytho
 
 ## Focused QA prerequisite — PR #61
 
-[PR #61](https://github.com/Lost-and-Fonds/stashd/pull/61) changes only `ObjectWriteLockTest.php`: the child-cleanup loop checks its running state in its condition rather than using `break` inside `finally`. It keeps the status check, conditional 10 ms wait, two-second deadline, termination fallback and process reaping. It changes no production code or frozen transaction files.
+[PR #61](https://github.com/Lost-and-Fonds/stashd-core-php/pull/61) changes only `ObjectWriteLockTest.php`: the child-cleanup loop checks its running state in its condition rather than using `break` inside `finally`. It keeps the status check, conditional 10 ms wait, two-second deadline, termination fallback and process reaping. It changes no production code or frozen transaction files.
 
 The fix is based on `dev` `9045241`, not the Phase 2 branch. Therefore its totals are different baselines, not a reduction of Phase 2's 1,163 errors:
 

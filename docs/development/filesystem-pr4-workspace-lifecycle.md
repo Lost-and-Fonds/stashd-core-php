@@ -1,7 +1,7 @@
 # Filesystem workspace lifecycle implementation
 
 **Draft implementation; return for review before merge.** This follows the
-[review on #93](https://github.com/Lost-and-Fonds/stashd/pull/93#issuecomment-6620709976).
+[review on #93](https://github.com/Lost-and-Fonds/stashd-core-php/pull/93#issuecomment-6620709976).
 The acceptance baseline remains `d322325` on #93, unchanged. Its original
 [failure report](filesystem-pr4-acceptance.md) records the pre-fix findings,
 not the behavior of this implementation branch.
@@ -82,7 +82,7 @@ file digest checks, matching-file inode reuse and per-file rename remain intact.
 
 ### Ordinary ownership-initialization failure
 
-The [follow-up review](https://github.com/Lost-and-Fonds/stashd/pull/94#issuecomment-6624299066)
+The [follow-up review](https://github.com/Lost-and-Fonds/stashd-core-php/pull/94#issuecomment-6624299066)
 identified a gap before the receipt handle exists: a signing exception or failed
 exclusive receipt open used to strand this invocation's empty directory.
 
@@ -191,7 +191,7 @@ with no active fixture sessions; neither was modified or removed.
 
 ### CI execution budget
 
-The log for baseline [run 41751600893](https://github.com/Lost-and-Fonds/stashd/actions/runs/41751600893)
+The log for baseline [run 41751600893](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41751600893)
 reports the two known product failures and a completed Pest duration of
 **724.77 seconds**, then the action's **12-minute timeout**. The timeout is a
 separate execution-budget problem, not evidence of a third product defect.

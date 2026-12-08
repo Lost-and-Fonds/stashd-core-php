@@ -1,8 +1,8 @@
 # OPS-C02 durable delivery: implementation and proof limits
 
-The approved seven contracts from draft [PR #77](https://github.com/Lost-and-Fonds/stashd/pull/77)
+The approved seven contracts from draft [PR #77](https://github.com/Lost-and-Fonds/stashd-core-php/pull/77)
 are imported unchanged from `22d23df`. That commit changes only formatting;
-its [complete CI run](https://github.com/Lost-and-Fonds/stashd/actions/runs/41000126637)
+its [complete CI run](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41000126637)
 passed. The implementation branch starts at current `dev`, `42327fb`, containing
 merged PR #74. No merge or OPS-C03 work is included.
 
