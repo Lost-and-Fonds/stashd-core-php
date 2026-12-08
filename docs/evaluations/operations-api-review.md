@@ -60,18 +60,18 @@ GitHub returned **12** inline comments (the request described 11). All remain un
 
 | Inline comment | Change |
 | --- | --- |
-| [4434138370](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434138370) | Job owns key/observation; production Work removed |
-| [4434148007](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434148007) | Removed repetitive narrative comments; retained concurrency/recovery invariants |
-| [4434151815](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434151815) | Assignment constructor |
-| [4434153910](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434153910) | Assignments::update() |
-| [4434154750](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434154750) | Imports across touched integration classes |
-| [4434155925](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434155925) | One real Assignment entity |
-| [4434157522](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434157522) | Demand constructor; other entities constructor-built too |
-| [4434159288](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434159288) | Read-only Worker::status() |
-| [4434161138](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434161138) | AssignmentRecord replaced by Assignment |
-| [4434161369](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434161369) | AttemptRecord renamed Attempt |
-| [4434162479](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434162479) | Stable job_type + opaque work_key replace Work fields |
-| [4434164743](https://github.com/Lost-and-Fonds/stashd/pull/83#discussion_r4434164743) | Separate Checkpoint, CustodyReceipt and Result |
+| [4434138370](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434138370) | Job owns key/observation; production Work removed |
+| [4434148007](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434148007) | Removed repetitive narrative comments; retained concurrency/recovery invariants |
+| [4434151815](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434151815) | Assignment constructor |
+| [4434153910](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434153910) | Assignments::update() |
+| [4434154750](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434154750) | Imports across touched integration classes |
+| [4434155925](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434155925) | One real Assignment entity |
+| [4434157522](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434157522) | Demand constructor; other entities constructor-built too |
+| [4434159288](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434159288) | Read-only Worker::status() |
+| [4434161138](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434161138) | AssignmentRecord replaced by Assignment |
+| [4434161369](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434161369) | AttemptRecord renamed Attempt |
+| [4434162479](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434162479) | Stable job_type + opaque work_key replace Work fields |
+| [4434164743](https://github.com/Lost-and-Fonds/stashd-core-php/pull/83#discussion_r4434164743) | Separate Checkpoint, CustodyReceipt and Result |
 
 No submitted comment requires an unresolved design decision. Human review should verify the choices above; no threads were resolved automatically.
 

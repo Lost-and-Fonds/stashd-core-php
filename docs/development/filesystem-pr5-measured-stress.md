@@ -3,7 +3,7 @@
 **Status: the genuine pinned 10,000-Item round trip passed, following separate
 100- and 1,000-Item passes. Workflow integration and local QA are complete;
 architectural review is required before merging.** PRs 1–4 are merged. The 10,000-file
-manifest/reference supplied by [#85](https://github.com/Lost-and-Fonds/stashd/pull/85)
+manifest/reference supplied by [#85](https://github.com/Lost-and-Fonds/stashd-core-php/pull/85)
 remain unchanged. This work deliberately lives in `tests/Stress`, outside
 ordinary Pest/PR CI. There are no production code, schema, queue, OCFL or
 framework changes.
@@ -51,7 +51,7 @@ progress; it does not write archival data or fabricate Results.
 
 ## Harness review (2026-11-04)
 
-The initial CI run [41793399880](https://github.com/Lost-and-Fonds/stashd/actions/runs/41793399880)
+The initial CI run [41793399880](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41793399880)
 passed formatting, lint, static analysis and the full routine suite. Local
 inspection found an uninitialized publication-report identity set; it is now
 initialized before pagination. The shared CLI assertion now includes malformed
@@ -467,7 +467,7 @@ or memory limit was raised to obtain the pass.
 
 ### Hosted workflow and downloadable evidence
 
-Manual [run 41815932228](https://github.com/Lost-and-Fonds/stashd/actions/runs/41815932228)
+Manual [run 41815932228](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41815932228)
 on **`b20dc9d` completed successfully**. Its real-application job executed all
 three cases serially, using the branch's new workflow (the run list may still
 display the workflow's older default-branch name). This establishes that the
@@ -499,7 +499,7 @@ reports `content/size mismatch` and
 acceptance result requiring that failure. Thus both positive and negative checks
 ran inside the actual workflow.
 
-The [downloadable artifact](https://github.com/Lost-and-Fonds/stashd/actions/runs/41815932228/artifacts/13327815942)
+The [downloadable artifact](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41815932228/artifacts/13327815942)
 is **`pr5-measurements-41815932228-1`**, retained for 14 days. It was downloaded
 and inspected: exactly three complete JSON reports, every report ending at
 `negative_control_rejected`, and no env files, credential descriptors or credential
@@ -509,8 +509,8 @@ The checked-in tables preserve the principal observations after artifact expiry.
 
 ## QA and review
 
-- Initial CI [41793399880](https://github.com/Lost-and-Fonds/stashd/actions/runs/41793399880)
-  and harness-fix CI [41803925326](https://github.com/Lost-and-Fonds/stashd/actions/runs/41803925326)
+- Initial CI [41793399880](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41793399880)
+  and harness-fix CI [41803925326](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41803925326)
   passed formatting, lint, static analysis and the complete routine suite.
 - Local full **`composer qa` passed: 612 passed, 37,809 assertions**, with
   **42 pre-existing incomplete contracts**, and four existing informational Mago
@@ -526,7 +526,7 @@ The checked-in tables preserve the principal observations after artifact expiry.
 - Lerd capture was temporarily disabled for ordinary local QA to avoid the
   collector's PHP 8.5 warning; it is restored afterward. Measured stress children
   used the isolated ini override described above.
-- Integrated-workflow revision [CI 41815939321](https://github.com/Lost-and-Fonds/stashd/actions/runs/41815939321)
+- Integrated-workflow revision [CI 41815939321](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41815939321)
   passed; the manually dispatched heavy workflow and downloaded artifacts were
   independently inspected as recorded above.
 

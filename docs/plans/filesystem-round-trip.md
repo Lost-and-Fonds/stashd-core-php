@@ -4,7 +4,7 @@
 
 ## Basis and approach
 
-This plan incorporates the [review comment on #85](https://github.com/Lost-and-Fonds/stashd/pull/85#issuecomment-6594803803). [#28](https://github.com/Lost-and-Fonds/stashd/issues/28) defines the Filesystem milestone; [#85](https://github.com/Lost-and-Fonds/stashd/pull/85) and its [fixture specification](../development/microtext-fixture.md) define independent verification and stress evidence. Those documents remain authoritative rather than being reproduced here.
+This plan incorporates the [review comment on #85](https://github.com/Lost-and-Fonds/stashd-core-php/pull/85#issuecomment-6594803803). [#28](https://github.com/Lost-and-Fonds/stashd-core-php/issues/28) defines the Filesystem milestone; [#85](https://github.com/Lost-and-Fonds/stashd-core-php/pull/85) and its [fixture specification](../development/microtext-fixture.md) define independent verification and stress evidence. Those documents remain authoritative rather than being reproduced here.
 
 Reuse existing discovery, acquisition, identity reassociation, preservation transactions, exact-version selection and Filesystem publication. Connect them to minimal real Catalogue records and the existing Worker → Messenger → Durable execution path.
 
@@ -81,7 +81,7 @@ Tests written first verify modified-path identity, rename-as-new behaviour, reta
 
 Keep observations in existing discovery persistence. No new archival-history store or rename inference.
 
-Observed proof in #92: the routine mutation suite passed **2 tests / 2,048 assertions**; combined PR 1–3, acquisition, discovery and publication regressions passed **38 tests / 6,689 assertions**. Temporarily substituting latest-head Asset revisions **and sizes** let both Broadcast Jobs complete, but the independent historical-byte oracle rejected the output. The mutation was removed; no production change was needed. Full Lerd QA passed **586 tests**, with **42 existing incomplete contracts** and four existing informational analysis notices. [CI run #59](https://github.com/Lost-and-Fonds/stashd/actions/runs/41739433866), on `017594e`, completed green including full Pest.
+Observed proof in #92: the routine mutation suite passed **2 tests / 2,048 assertions**; combined PR 1–3, acquisition, discovery and publication regressions passed **38 tests / 6,689 assertions**. Temporarily substituting latest-head Asset revisions **and sizes** let both Broadcast Jobs complete, but the independent historical-byte oracle rejected the output. The mutation was removed; no production change was needed. Full Lerd QA passed **586 tests**, with **42 existing incomplete contracts** and four existing informational analysis notices. [CI run #59](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41739433866), on `017594e`, completed green including full Pest.
 
 The explicitly requested opt-in 400-file mutation run passed **1 test / 57,329 assertions** in Lerd PHP 8.5/PostgreSQL: 100 added, 200 changed, 50 renamed and 30 removed; 470 live source files, 550 preserved Items, and independently verified 400-Item historical / 550-Item current outputs after source deletion. Elapsed time was **270.63 seconds**, not a throughput benchmark. The stress test remains outside routine PHPUnit suites; the command and cleanup evidence are in the linked PR 3 record.
 

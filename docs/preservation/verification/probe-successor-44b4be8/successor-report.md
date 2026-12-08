@@ -4,7 +4,7 @@
 
 ## Authorization and scope
 
-Authority: [PR #63 review 5620898845](https://github.com/Lost-and-Fonds/stashd/pull/63#pullrequestreview-5620898845), followed by the explicit correction task. The reviewer authorized only the object-validation and failed-output-read corrections in `tests/Support/RecordsAndArchives/TransactionProbe.php`, outside-file regression tests and a separate acceptance-review step. Further protected-file defects are not preauthorized.
+Authority: [PR #63 review 5620898845](https://github.com/Lost-and-Fonds/stashd-core-php/pull/63#pullrequestreview-5620898845), followed by the explicit correction task. The reviewer authorized only the object-validation and failed-output-read corrections in `tests/Support/RecordsAndArchives/TransactionProbe.php`, outside-file regression tests and a separate acceptance-review step. Further protected-file defects are not preauthorized.
 
 Base: current #57 integration branch `test/recoverable-preservation-phase1` at `d01cad7873ebd2d2f6cf643edc848135e47cacf9`.
 

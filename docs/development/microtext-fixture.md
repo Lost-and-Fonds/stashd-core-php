@@ -52,7 +52,7 @@ The truncated SHA-256 is a compact filename/checksum, *not* a security guarantee
 
 ## Engineering sequence proposed for Sol to plan
 
-First inspect the merged implementation and current architectural notes, especially [#28](https://github.com/Lost-and-Fonds/stashd/issues/28), the current plugin-API contract status, and `PreservationTransaction`, `AssetArchive`, `ItemArchive`, `Worker` and `VerifyAsset`. **Plan the work; do not implement the entire system in one PR.**
+First inspect the merged implementation and current architectural notes, especially [#28](https://github.com/Lost-and-Fonds/stashd-core-php/issues/28), the current plugin-API contract status, and `PreservationTransaction`, `AssetArchive`, `ItemArchive`, `Worker` and `VerifyAsset`. **Plan the work; do not implement the entire system in one PR.**
 
 - Establish the smallest *single-file* authentic Stash → Input → Catalogue → Job → Vault → Broadcast round trip with independent output verification, ideally as an acceptance test written first.
 - Extend to bounded directory discovery, repeatability and exact version updates, still with tiny smoke fixtures.

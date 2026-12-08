@@ -1,8 +1,8 @@
 # PR 3 acceptance: filesystem mutation and historical reconstruction
 
 **Status: routine and full mutation acceptance verified against the existing implementation.**
-[PR #87](https://github.com/Lost-and-Fonds/stashd/pull/87) and
-[PR #89](https://github.com/Lost-and-Fonds/stashd/pull/89) are merged into `dev`.
+[PR #87](https://github.com/Lost-and-Fonds/stashd-core-php/pull/87) and
+[PR #89](https://github.com/Lost-and-Fonds/stashd-core-php/pull/89) are merged into `dev`.
 The substantive PR 3 tests and full 400-file mutation workload pass without
 production changes; see the observed results below. The stress test remains opt-in.
 
@@ -131,7 +131,7 @@ from this acceptance contract.
 - Test roots and databases are disposable, and mutation manifests never live
   inside the scanned source directory.
 - The 11 fast Python Microtext regressions, including three mutation-oracle tests,
-  passed in [GitHub CI run 41595049598](https://github.com/Lost-and-Fonds/stashd/actions/runs/41595049598).
+  passed in [GitHub CI run 41595049598](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41595049598).
   That run stopped at Mago formatting (one PHP file), before PHP syntax,
   static analysis or Pest. Local validation below closes the routine and full
   PR 3 mutation gates, not the later PR 4/5 gates.
@@ -216,7 +216,7 @@ were left untouched rather than deleting potentially unrelated fixtures.
 
 ### Review follow-up: full mutation workload and CI
 
-[CI run #59](https://github.com/Lost-and-Fonds/stashd/actions/runs/41739433866)
+[CI run #59](https://github.com/Lost-and-Fonds/stashd-core-php/actions/runs/41739433866)
 completed **green** on `017594e`, including Python, formatting, lint, analysis
 and the complete Pest suite. This confirms the run named in the #92 review;
 it is not a claim about a later documentation-only commit's CI run.
