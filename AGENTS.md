@@ -42,8 +42,10 @@ or public media catalogue.
 
 ### Repository identity and navigation
 
-This repository is **`Lost-and-Fonds/stashd`** on GitHub. Do not infer the
-GitHub owner or repository name from the local checkout path.
+This repository is **`Lost-and-Fonds/stashd-core-php`** on GitHub, the maintained
+PHP application/reference. **`Lost-and-Fonds/stashd`** is the separate Rust
+application. The PHP runtime and plugin baseline below apply to this repository.
+Do not infer the GitHub owner or repository name from the local checkout path.
 
 Navigate the repository deliberately.
 

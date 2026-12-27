@@ -1,5 +1,12 @@
 # Stashd
 
+This repository, `Lost-and-Fonds/stashd-core-php`, is the maintained PHP
+application/reference for existing PHP installations. The primary Rust
+application is now [`Lost-and-Fonds/stashd`](https://github.com/Lost-and-Fonds/stashd).
+The descriptions and deployment/plugin instructions below concern this PHP
+implementation. Rust has its own implemented profiles and migration gates;
+it is not a drop-in upgrade for a PHP installation.
+
 **Stashd is a self-hosted tool for preserving media you care about.**
 
 The basic idea is simple:
